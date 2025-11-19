@@ -1,0 +1,27 @@
+# Core Application
+PyQt6==6.6.1
+PyQt6-Qt6==6.6.1
+
+# AI/ML Libraries
+tensorflow==2.15.0
+numpy==1.24.3
+opencv-python==4.9.0.80
+Pillow==10.2.0
+scikit-learn==1.4.0
+
+# Data Processing
+pandas==2.2.0
+
+# Database
+sqlalchemy==2.0.25
+
+# Export Functionality
+reportlab==4.0.9
+openpyxl==3.1.2
+
+# Utilities
+python-dotenv==1.0.1
+requests==2.31.0
+
+# Build Tools
+pyinstaller==6.3.0
